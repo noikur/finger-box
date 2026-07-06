@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Finger Box</title>
+    </head>
+    <body>
+        <h1>Finger Box</h1>
+        <div id="status">Click Start to enable your camera</div>
+        <button id="start-btn" onclick="startCam()">start camera</button>
+
+        <div id="canvas-wrap">
+            <video id="video" autoplay playsinline style="display: none;"></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div id="legend">
+            <span><span class="dot" style="background:#4ade80"></span>Right hand — corner 1</span>
+            <span><span class="dot" style="background:#60a5fa"></span>Left hand — corner 2</span>
+            <span><span class="dot" style="background:#f97316"></span>Pinching</span>
+            <span><span class="dot" style="background:#facc15"></span>Box</span>
+        </div>
+        <div id="hint">
+            Pinch thumb + index finger to set a corner.<br>
+            Use <strong>both hands</strong> at once to draw a box.
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+        <script src="script.js" defer></script>
+    </body>
+</html>
